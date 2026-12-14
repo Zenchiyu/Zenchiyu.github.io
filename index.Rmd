@@ -1,7 +1,7 @@
 ---
 title: "Stéphane Liem Nguyen"
 description: |
-  Welcome to my website! I am Stéphane and this is my learning journey.
+  PhD student in Computer Science at the University of Geneva. Research interests in generative models, generation order, and sequentialization.
    
 site: distill::distill_website
 ---
@@ -34,14 +34,15 @@ d-title {
 <img align="left" src="static/images/profile-circle.png" width="200">
 </td>
 <td>
-Hello! My academic interests revolve around World Models & Decision-making :)
+<p>I'm a PhD student in Computer Science at the University of Geneva, supervised by <a href="https://fleuret.org/">François Fleuret</a> in the <a href="https://www.unige.ch/mlg/">Machine Learning Group</a>.</p>
+<p>I'm interested in generative models, particularly for images and video. I'm currently exploring generation order and the degree of sequentialization in diffusion and autoregressive models, using discrete tasks as a starting point.</p>
 </td>
 </tr>
 <tr>
 <td>
 <p class="small">
 **Stéphane Liem Nguyen**<br>
-PhD student in Machine Learning at University of Geneva<br>
+PhD student in Computer Science<br>
 <!---Email--->
   <a href="mailto:stephaneliem.nguyen@gmail.com" target="_blank" rel="noopener noreferrer"><i class="fa fa-envelope" aria-hidden="true"></i></a>&nbsp;
 <!---Linkedin--->
@@ -65,3 +66,17 @@ University Email: <a href="mailto:stephane.nguyen@unige.ch">first.last@unige.ch<
 </video> --->
 
 ---
+
+## Continuous diffusion for discrete reasoning
+
+In our work on continuous diffusion, we found that keeping each sampling step close to the current noisy state can hurt discrete reasoning. Removing this direct dependence, or training models to recover from noised versions of their own intermediate predictions, improves validity across several tasks.
+
+Mariia's thread below explains the findings in more detail. [Read the preprint](https://arxiv.org/abs/2609.09009).
+
+<blockquote class="twitter-tweet" data-align="center" data-conversation="none" data-lang="en" data-dnt="true"><p lang="en" dir="ltr">1/5<br>Continuous diffusion may be better at discrete reasoning than standard sampling suggests.<br><br>We took SRM&#39;s MNIST-Sudoku Hard checkpoint (arXiv 2502.21075) and changed ONLY the sampler:<br><br>❗ 0.8% → 65.7% valid boards solved, without retraining. Why does standard sampling fail?🧵 <a href="https://t.co/Kar39ru4gv">pic.twitter.com/Kar39ru4gv</a></p>&mdash; Mariia Drozdova (@MariiaD_ML) <a href="https://x.com/MariiaD_ML/status/2114480026582220957">October 25, 2026</a></blockquote>
+
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+
+## Outside research
+
+<p>Away from the screen, I've practised kenjutsu and aikido since 2022. I started martial arts to learn how to fall and get back up, and keep practising to develop my balance and control. I also teach kenjutsu classes when my instructor is away.</p>

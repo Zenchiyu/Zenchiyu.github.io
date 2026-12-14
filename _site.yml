@@ -8,7 +8,7 @@ navbar:
   right:
     - text: "Home"
       href: index.html
-    - text: "About"
+    - text: "CV"
       href: about.html
   # search: false
 base_url: https://zenchiyu.github.io

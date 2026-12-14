@@ -20,6 +20,7 @@
 
 <style type="text/css">code{white-space: pre;}</style>
 <style type="text/css" data-origin="pandoc">
+html { -webkit-text-size-adjust: 100%; }
 pre > code.sourceCode { white-space: pre; position: relative; }
 pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
 pre > code.sourceCode > span:empty { height: 1.2em; }
@@ -90,27 +91,27 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   <!--radix_placeholder_meta_tags-->
   <title>Stéphane Liem Nguyen</title>
 
-  <meta property="description" itemprop="description" content="Welcome to my website! I am Stéphane and this is my learning journey."/>
+  <meta property="description" itemprop="description" content="PhD student in Computer Science at the University of Geneva. Research interests in generative models, generation order, and sequentialization."/>
 
 
 
   <!--  https://developers.facebook.com/docs/sharing/webmasters#markup -->
   <meta property="og:title" content="Stéphane Liem Nguyen"/>
   <meta property="og:type" content="article"/>
-  <meta property="og:description" content="Welcome to my website! I am Stéphane and this is my learning journey."/>
+  <meta property="og:description" content="PhD student in Computer Science at the University of Geneva. Research interests in generative models, generation order, and sequentialization."/>
   <meta property="og:locale" content="en_US"/>
   <meta property="og:site_name" content="Stéphane Liem Nguyen"/>
 
   <!--  https://dev.twitter.com/cards/types/summary -->
   <meta property="twitter:card" content="summary"/>
   <meta property="twitter:title" content="Stéphane Liem Nguyen"/>
-  <meta property="twitter:description" content="Welcome to my website! I am Stéphane and this is my learning journey."/>
+  <meta property="twitter:description" content="PhD student in Computer Science at the University of Geneva. Research interests in generative models, generation order, and sequentialization."/>
 
   <!--/radix_placeholder_meta_tags-->
   <!--radix_placeholder_rmarkdown_metadata-->
 
   <script type="text/json" id="radix-rmarkdown-metadata">
-  {"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["title","description","site"]}},"value":[{"type":"character","attributes":{},"value":["Stéphane Liem Nguyen"]},{"type":"character","attributes":{},"value":["Welcome to my website! I am Stéphane and this is my learning journey.\n \n"]},{"type":"character","attributes":{},"value":["distill::distill_website"]}]}
+  {"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["title","description","site"]}},"value":[{"type":"character","attributes":{},"value":["Stéphane Liem Nguyen"]},{"type":"character","attributes":{},"value":["PhD student in Computer Science at the University of Geneva. Research interests in generative models, generation order, and sequentialization.\n \n"]},{"type":"character","attributes":{},"value":["distill::distill_website"]}]}
   </script>
   <!--/radix_placeholder_rmarkdown_metadata-->
   <!--radix_placeholder_navigation_in_header-->
@@ -2254,15 +2255,16 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   /*-- Additional custom styles --*/
   /* Add any additional CSS rules below                      */
 
-  /*Fix the footer at the bottom of the webpage
-  see:
-  - https://github.com/rstudio/distill/issues/464
-  - https://developer.mozilla.org/fr/docs/Web/CSS/overflow
-  */
+  /* Keep the footer in normal flow so it cannot cover the last lines. */
   .distill-site-footer {
-      position: fixed;
-      overflow: hidden;
-      bottom: 0;
+      position: static;
+      overflow: visible;
+  }
+
+  /* Leave breathing room below the final section on both page templates. */
+  d-article,
+  .d-article {
+      padding-bottom: 2.5rem;
   }
 
   p.small {
@@ -2438,7 +2440,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
     color: var(--hover-color, white);
   }</style>
   <!--/radix_placeholder_distill-->
-  <script src="site_libs/header-attrs-2.29/header-attrs.js"></script>
+  <script src="site_libs/header-attrs-2.32/header-attrs.js"></script>
   <script src="site_libs/popper-2.6.0/popper.min.js"></script>
   <link href="site_libs/tippy-6.2.7/tippy.css" rel="stylesheet" />
   <link href="site_libs/tippy-6.2.7/tippy-light-border.css" rel="stylesheet" />
@@ -2458,7 +2460,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <!--radix_placeholder_front_matter-->
 
 <script id="distill-front-matter" type="text/json">
-{"title":"Stéphane Liem Nguyen","description":"Welcome to my website! I am Stéphane and this is my learning journey.","authors":[]}
+{"title":"Stéphane Liem Nguyen","description":"PhD student in Computer Science at the University of Geneva. Research interests in generative models, generation order, and sequentialization.","authors":[]}
 </script>
 
 <!--/radix_placeholder_front_matter-->
@@ -2470,7 +2472,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="nav-right">
 <a href="index.html">Home</a>
-<a href="about.html">About</a>
+<a href="about.html">CV</a>
 <a href="javascript:void(0);" class="nav-toggle">&#9776;</a>
 </div>
 </nav>
@@ -2484,7 +2486,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 
 <!--radix_placeholder_categories-->
 <!--/radix_placeholder_categories-->
-<p><p>Welcome to my website! I am Stéphane and this is my learning journey.</p></p>
+<p><p>PhD student in Computer Science at the University of Geneva. Research interests in generative models, generation order, and sequentialization.</p></p>
 </div>
 
 
@@ -2504,14 +2506,19 @@ d-title {
 <img align="left" src="static/images/profile-circle.png" width="200">
 </td>
 <td>
-Hello! My academic interests revolve around World Models &amp; Decision-making :)
+<p>
+I’m a PhD student in Computer Science at the University of Geneva, supervised by <a href="https://fleuret.org/">François Fleuret</a> in the <a href="https://www.unige.ch/mlg/">Machine Learning Group</a>.
+</p>
+<p>
+I’m interested in generative models, particularly for images and video. I’m currently exploring generation order and the degree of sequentialization in diffusion and autoregressive models, using discrete tasks as a starting point.
+</p>
 </td>
 </tr>
 <tr>
 <td>
 <p class="small">
 <strong>Stéphane Liem Nguyen</strong><br>
-PhD student in Machine Learning at University of Geneva<br>
+PhD student in Computer Science<br>
 <!---Email--->
 <a href="mailto:stephaneliem.nguyen@gmail.com" target="_blank" rel="noopener noreferrer"><i class="fa fa-envelope" aria-hidden="true"></i></a> 
 <!---Linkedin--->
@@ -2533,6 +2540,20 @@ University Email: <a href="mailto:stephane.nguyen@unige.ch">first.last@unige.ch<
   <source src="static/videos/carousel1.mp4" type="video/mp4">
 </video> --->
 <hr />
+<h2 id="continuous-diffusion-for-discrete-reasoning">Continuous diffusion for discrete reasoning</h2>
+<p>In our work on continuous diffusion, we found that keeping each sampling step close to the current noisy state can hurt discrete reasoning. Removing this direct dependence, or training models to recover from noised versions of their own intermediate predictions, improves validity across several tasks.</p>
+<p>Mariia’s thread below explains the findings in more detail. <a href="https://arxiv.org/abs/2609.09009">Read the preprint</a>.</p>
+<blockquote class="twitter-tweet" data-align="center" data-conversation="none" data-lang="en" data-dnt="true">
+<p lang="en" dir="ltr">
+1/5<br>Continuous diffusion may be better at discrete reasoning than standard sampling suggests.<br><br>We took SRM's MNIST-Sudoku Hard checkpoint (arXiv 2502.21075) and changed ONLY the sampler:<br><br>❗ 0.8% → 65.7% valid boards solved, without retraining. Why does standard sampling fail?🧵 <a href="https://t.co/Kar39ru4gv">pic.twitter.com/Kar39ru4gv</a>
+</p>
+— Mariia Drozdova (<span class="citation" data-cites="MariiaD_ML">@MariiaD_ML</span>) <a href="https://x.com/MariiaD_ML/status/2114480026582220957">October 25, 2026</a>
+</blockquote>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+<h2 id="outside-research">Outside research</h2>
+<p>
+Away from the screen, I’ve practised kenjutsu and aikido since 2022. I started martial arts to learn how to fall and get back up, and keep practising to develop my balance and control. I also teach kenjutsu classes when my instructor is away.
+</p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode r distill-force-highlighting-css"><code class="sourceCode r"></code></pre></div>
 <!--radix_placeholder_article_footer-->
 <!--/radix_placeholder_article_footer-->

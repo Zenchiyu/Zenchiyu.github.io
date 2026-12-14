@@ -1,69 +1,12 @@
 ---
-title: "About"
+title: "CV"
 ---
 
-<!---  <img src="static/images/profile.jpeg" alt="Profile Picture" class="profile-picture"> --->
-
-<table>
-<tr>
-<td>
-<img align="left" src="static/images/profile-circle.png" width="200">
-</td>
-<td>
-Hello! My academic interests revolve around World Models & Decision-making :)
-</td>
-</tr>
-<tr>
-<td>
-<p class="small">
-**Stéphane Liem Nguyen**<br>
-PhD student in Machine Learning at University of Geneva<br>
-<!---Email--->
-  <a href="mailto:stephane13ste@gmail.com" target="_blank" rel="noopener noreferrer"><i class="fa fa-envelope" aria-hidden="true"></i></a>&nbsp;
-<!---Linkedin--->
-  <a href="https://www.linkedin.com/in/stéphane-liem-nguyen/" target="_blank" rel="noopener noreferrer"><i class="fa fa-linkedin"></i></a>&nbsp;
-<!---GitHub--->
-  <a href="https://github.com/Zenchiyu/" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>&nbsp;
-<!---ResearchGate--->
-  <a href="https://www.researchgate.net/profile/Stephane_Nguyen?ev=hdr_xprf&_tp=eyJjb250ZXh0Ijp7InBhZ2UiOiJfZGlyZWN0In19" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-researchgate"></i></a>&nbsp;
-</p>
-</td>
-<td>
-University Email: <a href="mailto:stephane.nguyen@unige.ch">first.last@unige.ch</a>
-</td>
-</tr>
-</table>
+[Download my CV (PDF)](static/pdfs/academic_cv.pdf)
 
 ```{r out.width = "100%", out.height = "700px", echo=FALSE}
 knitr::include_graphics("static/pdfs/academic_cv.pdf") 
 ```
-
-<!--- -------------------------------------- --->
-**Selected Projects**
-
-<table>
-<tr>
-<td>
-**Advanced Formal Tools**</td>&emsp;<td>PRISM case study with an investor in a simplified market (<a href="https://github.com/Zenchiyu/advanced-formal-tools" target="_blank" rel="noopener noreferrer">Github</a>)</td>
-
-<tr>
-<td>
-**Bachelor Project**</td>&emsp;<td>Implementation of learning methods inspired by reinforcement learning for symmetric rendezvous problem on the line (<a href="https://github.com/Zenchiyu/bachelor-project" target="_blank" rel="noopener noreferrer">Github</a>, <a href="https://colab.research.google.com/drive/1PQ_DDKtybPYOu60aEphWkZo64BNJOjAH#scrollTo=3oHNhsAj_vgA" target="_blank" rel="noopener noreferrer"> google colab</a>).</td>
-
-<tr>
-<td>
-**Informatics Project**</td>&emsp;<td>Backend development: Implementation of REST services with Java, as well as PostgreSQL databases with Docker containers (<a href="https://github.com/Zenchiyu/pinfo-moviet" target="_blank" rel="noopener noreferrer">Github</a>)</td>
-
-<!--- https://github.com/Zenchiyu/gym_tic_tac_toe --->
-
-<tr>
-<td>
-**Computer Informatics Applications**</td>&emsp;<td>Automatization of several time-consuming manual procedures for climate simulations: e.g
-separating ocean from land using simple altitude thresholding (<a href="https://gitlab.com/mit_gcm/project" target="_blank" rel="noopener noreferrer">Gitlab</a>)</td>
-</tr>
-</table>
----
-
 
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = FALSE)

@@ -2,18 +2,18 @@
   "articles": [
     {
       "path": "about.html",
-      "title": "About",
+      "title": "CV",
       "author": [],
-      "contents": "\n\n\n\n\nHello! My academic interests revolve around World Models & Decision-making :)\n\n\n\nStéphane Liem Nguyen\nPhD student in Machine Learning at University of Geneva \n\n \n\n \n\n \n\n\n\nUniversity Email: first.last@unige.ch\n\n\n\n\nSelected Projects\n\nAdvanced Formal Tools\n\n \n\nPRISM case study with an investor in a simplified market (Github)\n\n\nBachelor Project\n\n \n\nImplementation of learning methods inspired by reinforcement learning for symmetric rendezvous problem on the line (Github,  google colab).\n\n\nInformatics Project\n\n \n\nBackend development: Implementation of REST services with Java, as well as PostgreSQL databases with Docker containers (Github)\n\n\n\nComputer Informatics Applications\n\n \n\nAutomatization of several time-consuming manual procedures for climate simulations: e.g\nseparating ocean from land using simple altitude thresholding (Gitlab)\n\n\n\n\n",
-      "last_modified": "2024-11-20T14:34:31+01:00"
+      "contents": "\nDownload my CV (PDF)\n\n\n\n\n\n",
+      "last_modified": "2026-12-14T11:26:55+01:00"
     },
     {
       "path": "index.html",
       "title": "Stéphane Liem Nguyen",
-      "description": "Welcome to my website! I am Stéphane and this is my learning journey.\n \n",
+      "description": "PhD student in Computer Science at the University of Geneva. Research interests in generative models, generation order, and sequentialization.\n \n",
       "author": [],
-      "contents": "\n\n\n\n\n\nHello! My academic interests revolve around World Models & Decision-making :)\n\n\n\nStéphane Liem Nguyen\nPhD student in Machine Learning at University of Geneva \n\n \n\n \n\n \n\n\n\nUniversity Email: first.last@unige.ch\n\n\n\n\n",
-      "last_modified": "2024-11-20T14:34:32+01:00"
+      "contents": "\n\n\n\n\n\n\nI’m a PhD student in Computer Science at the University of Geneva, supervised by François Fleuret in the Machine Learning Group.\n\n\nI’m interested in generative models, particularly for images and video. I’m currently exploring generation order and the degree of sequentialization in diffusion and autoregressive models, using discrete tasks as a starting point.\n\n\n\n\nStéphane Liem Nguyen\nPhD student in Computer Science \n\n \n\n \n\n \n\n\n\nUniversity Email: first.last@unige.ch\n\nContinuous diffusion for discrete reasoning\nIn our work on continuous diffusion, we found that keeping each sampling step close to the current noisy state can hurt discrete reasoning. Removing this direct dependence, or training models to recover from noised versions of their own intermediate predictions, improves validity across several tasks.\nMariia’s thread below explains the findings in more detail. Read the preprint.\n\n\n1/5Continuous diffusion may be better at discrete reasoning than standard sampling suggests.We took SRM's MNIST-Sudoku Hard checkpoint (arXiv 2502.21075) and changed ONLY the sampler:❗ 0.8% → 65.7% valid boards solved, without retraining. Why does standard sampling fail?🧵 pic.twitter.com/Kar39ru4gv\n\n— Mariia Drozdova (@MariiaD_ML) October 25, 2026\n\nOutside research\n\nAway from the screen, I’ve practised kenjutsu and aikido since 2022. I started martial arts to learn how to fall and get back up, and keep practising to develop my balance and control. I also teach kenjutsu classes when my instructor is away.\n\n\n\n\n",
+      "last_modified": "2026-12-14T11:26:56+01:00"
     }
   ],
   "collections": []

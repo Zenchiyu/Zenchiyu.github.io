@@ -20,6 +20,7 @@
 
 <style type="text/css">code{white-space: pre;}</style>
 <style type="text/css" data-origin="pandoc">
+html { -webkit-text-size-adjust: 100%; }
 pre > code.sourceCode { white-space: pre; position: relative; }
 pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
 pre > code.sourceCode > span:empty { height: 1.2em; }
@@ -88,26 +89,26 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 
 
   <!--radix_placeholder_meta_tags-->
-  <title>Stéphane Liem Nguyen: About</title>
+  <title>Stéphane Liem Nguyen: CV</title>
 
 
 
 
   <!--  https://developers.facebook.com/docs/sharing/webmasters#markup -->
-  <meta property="og:title" content="Stéphane Liem Nguyen: About"/>
+  <meta property="og:title" content="Stéphane Liem Nguyen: CV"/>
   <meta property="og:type" content="article"/>
   <meta property="og:locale" content="en_US"/>
   <meta property="og:site_name" content="Stéphane Liem Nguyen"/>
 
   <!--  https://dev.twitter.com/cards/types/summary -->
   <meta property="twitter:card" content="summary"/>
-  <meta property="twitter:title" content="Stéphane Liem Nguyen: About"/>
+  <meta property="twitter:title" content="Stéphane Liem Nguyen: CV"/>
 
   <!--/radix_placeholder_meta_tags-->
   <!--radix_placeholder_rmarkdown_metadata-->
 
   <script type="text/json" id="radix-rmarkdown-metadata">
-  {"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["title"]}},"value":[{"type":"character","attributes":{},"value":["About"]}]}
+  {"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["title"]}},"value":[{"type":"character","attributes":{},"value":["CV"]}]}
   </script>
   <!--/radix_placeholder_rmarkdown_metadata-->
   <!--radix_placeholder_navigation_in_header-->
@@ -2251,15 +2252,16 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   /*-- Additional custom styles --*/
   /* Add any additional CSS rules below                      */
 
-  /*Fix the footer at the bottom of the webpage
-  see:
-  - https://github.com/rstudio/distill/issues/464
-  - https://developer.mozilla.org/fr/docs/Web/CSS/overflow
-  */
+  /* Keep the footer in normal flow so it cannot cover the last lines. */
   .distill-site-footer {
-      position: fixed;
-      overflow: hidden;
-      bottom: 0;
+      position: static;
+      overflow: visible;
+  }
+
+  /* Leave breathing room below the final section on both page templates. */
+  d-article,
+  .d-article {
+      padding-bottom: 2.5rem;
   }
 
   p.small {
@@ -2435,7 +2437,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
     color: var(--hover-color, white);
   }</style>
   <!--/radix_placeholder_distill-->
-  <script src="site_libs/header-attrs-2.29/header-attrs.js"></script>
+  <script src="site_libs/header-attrs-2.32/header-attrs.js"></script>
   <script src="site_libs/popper-2.6.0/popper.min.js"></script>
   <link href="site_libs/tippy-6.2.7/tippy.css" rel="stylesheet" />
   <link href="site_libs/tippy-6.2.7/tippy-light-border.css" rel="stylesheet" />
@@ -2455,7 +2457,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <!--radix_placeholder_front_matter-->
 
 <script id="distill-front-matter" type="text/json">
-{"title":"About","authors":[]}
+{"title":"CV","authors":[]}
 </script>
 
 <!--/radix_placeholder_front_matter-->
@@ -2467,7 +2469,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 </div>
 <div class="nav-right">
 <a href="index.html">Home</a>
-<a href="about.html">About</a>
+<a href="about.html">CV</a>
 <a href="javascript:void(0);" class="nav-toggle">&#9776;</a>
 </div>
 </nav>
@@ -2477,7 +2479,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <!--/radix_placeholder_site_before_body-->
 
 <div class="d-title">
-<h1>About</h1>
+<h1>CV</h1>
 
 <!--radix_placeholder_categories-->
 <!--/radix_placeholder_categories-->
@@ -2486,79 +2488,10 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 
 
 <div class="d-article">
-<!---  <img src="static/images/profile.jpeg" alt="Profile Picture" class="profile-picture"> --->
-<table>
-<tr>
-<td>
-<img align="left" src="static/images/profile-circle.png" width="200">
-</td>
-<td>
-Hello! My academic interests revolve around World Models &amp; Decision-making :)
-</td>
-</tr>
-<tr>
-<td>
-<p class="small">
-<strong>Stéphane Liem Nguyen</strong><br>
-PhD student in Machine Learning at University of Geneva<br>
-<!---Email--->
-<a href="mailto:stephane13ste@gmail.com" target="_blank" rel="noopener noreferrer"><i class="fa fa-envelope" aria-hidden="true"></i></a> 
-<!---Linkedin--->
-<a href="https://www.linkedin.com/in/stéphane-liem-nguyen/" target="_blank" rel="noopener noreferrer"><i class="fa fa-linkedin"></i></a> 
-<!---GitHub--->
-<a href="https://github.com/Zenchiyu/" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a> 
-<!---ResearchGate--->
-<a href="https://www.researchgate.net/profile/Stephane_Nguyen?ev=hdr_xprf&_tp=eyJjb250ZXh0Ijp7InBhZ2UiOiJfZGlyZWN0In19" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-researchgate"></i></a> 
-</p>
-</td>
-<td>
-University Email: <a href="mailto:stephane.nguyen@unige.ch">first.last@unige.ch</a>
-</td>
-</tr>
-</table>
+<p><a href="static/pdfs/academic_cv.pdf">Download my CV (PDF)</a></p>
 <div class="layout-chunk" data-layout="l-body">
 <embed src="static/pdfs/academic_cv.pdf" width="100%" height="700px" type="application/pdf" />
 </div>
-<!--- -------------------------------------- --->
-<p><strong>Selected Projects</strong></p>
-<table>
-<tr>
-<td>
-<strong>Advanced Formal Tools</strong>
-</td>
- 
-<td>
-PRISM case study with an investor in a simplified market (<a href="https://github.com/Zenchiyu/advanced-formal-tools" target="_blank" rel="noopener noreferrer">Github</a>)
-</td>
-<tr>
-<td>
-<strong>Bachelor Project</strong>
-</td>
- 
-<td>
-Implementation of learning methods inspired by reinforcement learning for symmetric rendezvous problem on the line (<a href="https://github.com/Zenchiyu/bachelor-project" target="_blank" rel="noopener noreferrer">Github</a>, <a href="https://colab.research.google.com/drive/1PQ_DDKtybPYOu60aEphWkZo64BNJOjAH#scrollTo=3oHNhsAj_vgA" target="_blank" rel="noopener noreferrer"> google colab</a>).
-</td>
-<tr>
-<td>
-<strong>Informatics Project</strong>
-</td>
- 
-<td>
-Backend development: Implementation of REST services with Java, as well as PostgreSQL databases with Docker containers (<a href="https://github.com/Zenchiyu/pinfo-moviet" target="_blank" rel="noopener noreferrer">Github</a>)
-</td>
-<!--- https://github.com/Zenchiyu/gym_tic_tac_toe --->
-<tr>
-<td>
-<strong>Computer Informatics Applications</strong>
-</td>
- 
-<td>
-Automatization of several time-consuming manual procedures for climate simulations: e.g
-separating ocean from land using simple altitude thresholding (<a href="https://gitlab.com/mit_gcm/project" target="_blank" rel="noopener noreferrer">Gitlab</a>)
-</td>
-</tr>
-</table>
-<hr />
 <div class="sourceCode" id="cb1"><pre class="sourceCode r distill-force-highlighting-css"><code class="sourceCode r"></code></pre></div>
 <!--radix_placeholder_article_footer-->
 <!--/radix_placeholder_article_footer-->
