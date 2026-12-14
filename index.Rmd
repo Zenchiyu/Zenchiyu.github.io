@@ -31,7 +31,7 @@ d-title {
 <table>
 <tr>
 <td>
-<img align="left" src="static/images/profile-circle.png" width="200">
+<img class="profile-photo" align="left" src="static/images/profile-garden.png" alt="Stéphane Nguyen" width="200" height="200">
 </td>
 <td>
 <p>I'm a PhD student in Computer Science at the University of Geneva, supervised by <a href="https://fleuret.org/">François Fleuret</a> in the <a href="https://www.unige.ch/mlg/">Machine Learning Group</a>.</p>
